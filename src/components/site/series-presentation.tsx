@@ -114,7 +114,7 @@ function FrameRow({
             }
             width={1600}
             height={1100}
-            quality={88}
+            quality={90}
             sizes="(min-width: 1024px) 62vw, 100vw"
             // Frame 1 is what the page is opened to look at; the rest are
             // below the fold on every viewport this renders at.
