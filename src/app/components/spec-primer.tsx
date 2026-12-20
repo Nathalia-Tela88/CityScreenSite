@@ -7,6 +7,7 @@ import { useT } from "@/lib/i18n";
 import { CountUp } from "@/components/site/count-up";
 import { Cta, Display, Eyebrow, Lede, Section } from "@/components/site/primitives";
 import { LedWall } from "@/components/site/led-wall";
+import { Plain } from "@/components/site/plain";
 
 /**
  * A spec sheet is not marketing material — it is a set of promises. So this
@@ -58,6 +59,21 @@ const values: Record<string, Record<string, string>> = {
 };
 
 const rowKeys = ["pitch", "bright", "refresh", "ip"] as const;
+
+/**
+ * Each row's key in the plain-language glossary.
+ *
+ * The table's own row keys are not reusable here: "bright" is this table's
+ * shorthand, while the word the reader actually has to have explained is
+ * "nits". Mapping them keeps the table free to name its rows however the
+ * table wants without silently losing an explanation.
+ */
+const GLOSSARY_FOR_ROW: Record<string, string> = {
+  pitch: "pitch",
+  bright: "nits",
+  refresh: "refresh",
+  ip: "ip",
+};
 
 /**
  * Ingress ratings sit still while the other three count.
@@ -150,7 +166,12 @@ export function SpecPrimer() {
                 >
                   <span className="flex items-baseline gap-2.5">
                     <span className="font-display text-xl font-medium text-filament md:text-2xl">
-                      {metric.name}
+                      {/* The name carries its own plain-English answer, so a
+                          reader who does not know the term does not have to
+                          leave the table to find out. */}
+                      <Plain term={GLOSSARY_FOR_ROW[rowKeys[index]]}>
+                        {metric.name}
+                      </Plain>
                     </span>
                     <span className="font-mono text-xs font-medium uppercase tracking-[0.14em] text-signal">
                       {metric.unit}

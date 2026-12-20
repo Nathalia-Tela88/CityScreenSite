@@ -71,22 +71,50 @@ export const en = {
     ],
   },
 
+  /* The eyebrow used to read "P0.9 mm to P10 mm". It was the first thing a
+     visitor met after the hero, and to anyone who does not already buy LED it
+     said nothing at all. The range is still on the site — it is in the
+     specification matrix below, where a reader who wants it will look. */
   applications: {
-    eyebrow: "P0.9 mm to P10 mm",
-    heading: "A church needs silence. A billboard needs 10,000 nits.",
-    body: "We do not sell the same panel to both. Pick the discipline that matches the room and the spec follows from it.",
+    eyebrow: "Where it goes",
+    heading: "A church and a motorway need opposite screens",
+    body: "One has to disappear into a quiet room. The other has to stay readable through windscreen glare at seventy. Pick whichever looks like your situation — the specification is our job, not yours.",
+  },
+
+  /* Sits between the four situations and the specification matrix: the three
+     things a buyer can answer without knowing the trade. See
+     `src/app/components/choices.tsx` for why it is placed there. */
+  choices: {
+    eyebrow: "Start here",
+    heading: "Three questions. No numbers.",
+    body: "You do not need to know anything about LED to get a straight price out of us. Every figure further down this page is worked out from the answers to these three.",
+    items: [
+      {
+        question: "How close will people stand?",
+        body: "This decides more of the cost than anything else on the page. A screen read from two metres away is built differently from one read across four lanes of traffic. Pace it out and tell us roughly — near enough is fine.",
+      },
+      {
+        question: "Is it going outside?",
+        body: "Outdoors means sun, rain and, along this coast, salt in the air. An outdoor screen is far brighter and sealed shut against all three. An indoor one needs neither, and costs less for it.",
+      },
+      {
+        question: "Does it stay up, or come down?",
+        body: "A screen fixed to a building is engineered once and left there for years. One that goes up on Friday and comes down on Sunday night is built to be carried, stacked and rigged fast. They are genuinely different products.",
+      },
+    ],
+    close: "Answer those three on the phone and we can scope the job. Everything below this line is for the reader who wants to check our working.",
   },
 
   specPrimer: {
-    eyebrow: "Four numbers",
-    heading: "The spec sheet is a set of promises",
+    eyebrow: "The technical part",
+    heading: "Four numbers, if you want to check our working",
     /* The interactive wall. "Pixel pitch" is left untranslated in both
        locales — it is what Portuguese AV suppliers say. */
     pitchLabel: "Pixel pitch",
     /** {d} is the viewing distance in metres. */
     viewingDistance: "Sharp from {d} m back",
     wallHint: "Drag the pitch and watch the grid appear.",
-    body: "Understand these four and you will buy the right display, from us or from anyone. Everything else on a datasheet is downstream of them.",
+    body: "From here down, the page is written for people who already buy LED. You need none of it to get a quote — but if you want to know what we are quoting and why, these four numbers are what a specification is made of. Everything else on a datasheet is downstream of them.",
     caption: "Typical specification ranges by application",
     metrics: [
       {
@@ -769,18 +797,39 @@ export const pt: Dict = {
   },
 
   applications: {
-    eyebrow: "P0,9 mm a P10 mm",
-    heading: "Uma igreja precisa de silêncio. Um outdoor precisa de 10 000 nits.",
-    body: "Não vendemos o mesmo painel a ambos. Escolha a disciplina que corresponde ao espaço e a especificação decorre daí.",
+    eyebrow: "Onde vai ficar",
+    heading: "Uma igreja e uma autoestrada precisam de ecrãs opostos",
+    body: "Um tem de desaparecer numa sala silenciosa. O outro tem de continuar legível contra o reflexo do para-brisas a setenta. Escolha o que se parecer com a sua situação — a especificação é trabalho nosso, não seu.",
+  },
+
+  choices: {
+    eyebrow: "Comece por aqui",
+    heading: "Três perguntas. Sem números.",
+    body: "Não precisa de perceber nada de LED para ter um preço sério da nossa parte. Todos os valores mais abaixo nesta página saem das respostas a estas três perguntas.",
+    items: [
+      {
+        question: "A que distância vão estar as pessoas?",
+        body: "É isto que mais pesa no custo, mais do que tudo o resto nesta página. Um ecrã lido a dois metros é construído de outra maneira do que um lido do outro lado de quatro faixas de trânsito. Conte os passos e diga-nos por alto — aproximado chega.",
+      },
+      {
+        question: "Vai ficar na rua?",
+        body: "Na rua há sol, chuva e, nesta costa, sal no ar. Um ecrã de exterior é muito mais brilhante e está vedado contra os três. Um de interior não precisa de nada disso, e fica mais barato por isso.",
+      },
+      {
+        question: "Fica montado, ou é para desmontar?",
+        body: "Um ecrã fixo a um edifício é calculado uma vez e fica lá durante anos. Um que sobe à sexta-feira e desce no domingo à noite é feito para ser transportado, empilhado e montado depressa. São mesmo produtos diferentes.",
+      },
+    ],
+    close: "Responda a estas três ao telefone e conseguimos dimensionar o trabalho. Tudo o que vem abaixo desta linha é para quem quiser conferir as contas.",
   },
 
   specPrimer: {
-    eyebrow: "Quatro números",
-    heading: "A ficha técnica é um conjunto de promessas",
+    eyebrow: "A parte técnica",
+    heading: "Quatro números, para quem quiser conferir as contas",
     pitchLabel: "Pixel pitch",
     viewingDistance: "Nítido a partir de {d} m",
     wallHint: "Arraste o pitch e veja a grelha aparecer.",
-    body: "Perceba estes quatro e comprará o ecrã certo, connosco ou com qualquer outro. Tudo o resto numa ficha técnica decorre deles.",
+    body: "Daqui para baixo, a página é escrita para quem já compra LED. Não precisa de nada disto para pedir um orçamento — mas, se quiser saber o que estamos a orçamentar e porquê, é destes quatro números que se faz uma especificação. Tudo o resto numa ficha técnica decorre deles.",
     caption: "Intervalos típicos de especificação por aplicação",
     metrics: [
       {

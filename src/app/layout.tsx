@@ -36,7 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     // the visitor's stored choice before the first paint. suppressHydrationWarning
     // covers that deliberate mismatch on the html element only.
     <html
-      lang="en"
+      lang="pt"
       suppressHydrationWarning
       className={`dark ${plexMono.variable} h-full`}
     >

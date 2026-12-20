@@ -32,7 +32,7 @@ export const BOOT_SCRIPT = `
     d.classList.remove('light','dark');
     d.classList.add(t);
     var l = localStorage.getItem('${LOCALE_KEY}');
-    if (l !== 'en' && l !== 'pt') l = 'en';
+    if (l !== 'en' && l !== 'pt') l = 'pt';
     d.setAttribute('lang', l);
   } catch (e) {}
 })();
@@ -78,7 +78,7 @@ export function useTheme() {
 export function useLocale() {
   const locale = useHtmlState<Locale>(
     () => (document.documentElement.lang === "pt" ? "pt" : "en"),
-    "en",
+    "pt",
   );
 
   const setLocale = React.useCallback((next: Locale) => {
