@@ -4,9 +4,9 @@ import { ServicePage } from "@/components/site/service-page";
 import { PageTransition } from "@/components/site/page-transition";
 
 export const metadata: Metadata = {
-  title: "Commercial LED",
+  title: "LED comercial",
   description:
-    "Shopfront walls, window-facing displays and transparent glass LED up to 85% see-through, designed to sit inside a shopfit programme.",
+    "Paredes de montra, ecrãs voltados para a rua e LED transparente em vidro com até 85% de transparência, pensados para se integrarem no projeto da loja.",
 };
 
 export default function Page() {

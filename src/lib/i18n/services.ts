@@ -526,7 +526,7 @@ const pt: Service[] = [
       },
       {
         title: "Curvatura quando precisa",
-        body: "Fechos mecânicos de curvatura definem geometria côncava ou convexa em incrementos de quinze graus sem remapear a tela.",
+        body: "Fechos mecânicos de curvatura definem geometria côncava ou convexa em incrementos de quinze graus sem voltar a mapear a imagem.",
       },
     ],
     specTables: [
@@ -793,7 +793,7 @@ const pt: Service[] = [
       "Elementos em átrios de centros comerciais",
       "Paredes de destaque em showrooms",
       "Paredes de menu em restauração",
-      "Telas de átrio e receção",
+      "Ecrãs de átrio e receção",
     ],
     image: "/img/app-commercial.jpg",
     visuals: [
@@ -867,7 +867,7 @@ const pt: Service[] = [
         body: "O encapsulamento chip-on-board coloca uma camada contínua de resina sobre os díodos: resistente ao impacto, à prova de pó e lavável.",
       },
       {
-        title: "Tela verdadeiramente contínua",
+        title: "Superfície verdadeiramente contínua",
         body: "Juntas entre cabinetes abaixo de 0,1 mm, com módulos emparelhados em fábrica. Nenhuma linha de moldura atravessa um gráfico, um mapa ou uma imagem de vídeo.",
       },
       {

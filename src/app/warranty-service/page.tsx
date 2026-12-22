@@ -8,9 +8,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { WarrantyContent } from "./warranty-content";
 
 export const metadata: Metadata = {
-  title: "Warranty & service",
+  title: "Garantia e assistência",
   description:
-    "Five-year parts and labour warranty, spares held in Setúbal, four-hour average response and a full report after every service visit.",
+    "Garantia de cinco anos em peças e mão de obra, peças em stock em Setúbal e um relatório completo após cada intervenção.",
 };
 
 export default function Page() {

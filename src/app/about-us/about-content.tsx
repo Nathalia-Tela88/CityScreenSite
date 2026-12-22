@@ -9,7 +9,6 @@ import {
   Cta,
   Display,
   Eyebrow,
-  Metric,
   Section,
 } from "@/components/site/primitives";
 
@@ -51,29 +50,6 @@ export function AboutContent() {
               <p className="mt-3 text-base text-graphite">{principle.body}</p>
             </div>
           ))}
-        </div>
-      </Section>
-
-      <Section className="bg-cabinet py-20 md:py-28">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div>
-            <Eyebrow>{t.aboutPage.scaleEyebrow}</Eyebrow>
-            <Display as="h2" size="md" className="mt-6">
-              {t.aboutPage.scaleHeading}
-            </Display>
-            <p className="mt-5 max-w-sm text-base text-graphite">
-              {t.aboutPage.scaleBody}
-            </p>
-          </div>
-          <dl className="grid grid-cols-1 gap-x-10 gap-y-8 sm:grid-cols-2">
-            {t.aboutPage.numbers.map((number) => (
-              <Metric
-                key={number.label}
-                value={number.value}
-                label={number.label}
-              />
-            ))}
-          </dl>
         </div>
       </Section>
 

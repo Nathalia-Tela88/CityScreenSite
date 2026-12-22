@@ -8,9 +8,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { ProductsContent } from "./products-content";
 
 export const metadata: Metadata = {
-  title: "Products",
+  title: "Produtos",
   description:
-    "Four LED platforms from P0.9 mm fine-pitch to P10 mm outdoor. Full published specifications for professional, commercial, rental and DOOH installations.",
+    "Quatro plataformas LED, do pitch fino P0,9 mm ao exterior P10 mm. Especificações publicadas completas para instalações profissionais, comerciais, de aluguer e DOOH.",
 };
 
 export default function Page() {

@@ -105,8 +105,8 @@ const en: FaqBundle = {
   ],
   warranty: [
     {
-      q: "What is your average response time?",
-      a: "We respond to service calls within four hours during business days. Critical failures on outdoor digital displays are addressed same-day. Our Setúbal-based technicians are never more than a short drive from your site.",
+      q: "How quickly do you respond?",
+      a: "Critical failures on outdoor digital displays are addressed the same day. Our Setúbal-based technicians are never more than a short drive from your site.",
     },
     {
       q: "How far do you travel?",
@@ -335,7 +335,7 @@ const pt: FaqBundle = {
     },
     {
       q: "E o consumo de energia?",
-      a: "Um outdoor de estrada típico de 14×48 pés consome entre 40 e 60 amperes a 240 V com carga branca total. O consumo real é inferior, devido à variação de conteúdo e à modulação de luminosidade. Fornecemos cálculos de carga detalhados para o seu eletricista e para o pedido de ligação à rede.",
+      a: "Um outdoor de estrada típico, de cerca de 4,3 × 14,6 m, consome entre 40 e 60 amperes a 230 V com carga branca total. O consumo real é inferior, devido à variação de conteúdo e à modulação de luminosidade. Fornecemos cálculos de carga detalhados para o seu eletricista e para o pedido de ligação à rede.",
     },
     {
       q: "Como funciona a ligação?",
@@ -370,8 +370,8 @@ const pt: FaqBundle = {
   ],
   warranty: [
     {
-      q: "Qual é o tempo médio de resposta?",
-      a: "Respondemos a pedidos de assistência em quatro horas em dias úteis. Falhas críticas em ecrãs digitais exteriores são resolvidas no próprio dia. Os nossos técnicos, sediados em Setúbal, estão sempre a curta distância do seu local.",
+      q: "Com que rapidez respondem?",
+      a: "Falhas críticas em ecrãs digitais exteriores são resolvidas no próprio dia. Os nossos técnicos, sediados em Setúbal, estão sempre a curta distância do seu local.",
     },
     {
       q: "Até onde se deslocam?",
@@ -529,7 +529,7 @@ const pt: FaqBundle = {
         },
         {
           q: "Que potência é necessária?",
-          a: "Fornecemos um cálculo completo de carga elétrica durante o projeto. A maioria dos ecrãs comerciais exige um circuito dedicado de 208 V ou 600 V. Articulamos com o seu eletricista para garantir que o quadro tem capacidade.",
+          a: "Fornecemos um cálculo completo de carga elétrica durante o projeto. A maioria dos ecrãs comerciais exige um circuito dedicado, monofásico a 230 V ou trifásico a 400 V. Articulamos com o seu eletricista para garantir que o quadro tem capacidade.",
         },
         {
           q: "Pode ser montado na minha parede?",

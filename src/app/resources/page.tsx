@@ -8,9 +8,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { ResourcesContent } from "./resources-content";
 
 export const metadata: Metadata = {
-  title: "Resources",
+  title: "Recursos",
   description:
-    "Technical guides from CityScreen engineers: pixel pitch and viewing distance, nits and outdoor brightness, IP ratings, power loads and permit timelines in Portugal.",
+    "Guias técnicos dos engenheiros da CityScreen: pixel pitch e distância de visualização, nits e luminosidade exterior, graus de proteção IP, cargas elétricas e prazos de licenciamento em Portugal.",
 };
 
 export default function Page() {

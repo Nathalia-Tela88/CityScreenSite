@@ -92,14 +92,14 @@ const pt: Record<string, GlossaryEntry> = {
       "O brilho do ecrã. A televisão lá de casa anda nos 300. Um ecrã virado ao sol direto precisa de dezenas de vezes mais do que isso, ou ao meio-dia fica simplesmente a branco.",
   },
   cabinet: {
-    term: "Cabinet",
+    term: "Cabinete",
     plain:
       "Uma caixa de ecrã. Uma parede é feita de uma grelha destas aparafusadas umas às outras, como um chão feito de mosaicos. O tamanho da parede é só quantas se põem lado a lado.",
   },
   module: {
     term: "Módulo",
     plain:
-      "O mosaico mais pequeno que vai dentro de um cabinet e que acende de facto. Se uma parte do ecrã avariar, é esta peça que se troca — não a parede inteira.",
+      "O mosaico mais pequeno que vai dentro de um cabinete e que acende de facto. Se uma parte do ecrã avariar, é esta peça que se troca — não a parede inteira.",
   },
   ip: {
     term: "Grau IP",

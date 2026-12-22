@@ -4,9 +4,9 @@ import { ServicePage } from "@/components/site/service-page";
 import { PageTransition } from "@/components/site/page-transition";
 
 export const metadata: Metadata = {
-  title: "Rental LED",
+  title: "LED de aluguer",
   description:
-    "Quick-lock rental LED cabinets that fly straight, land flat and strike in minutes. Curve-ready frames, tool-free latches and redundant data paths.",
+    "Cabinetes LED de aluguer com fecho rápido que sobem a prumo, assentam planos e desmontam em minutos. Estruturas preparadas para curvatura, fechos sem ferramenta e caminhos de dados redundantes.",
 };
 
 export default function Page() {

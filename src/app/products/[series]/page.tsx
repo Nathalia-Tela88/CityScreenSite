@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import * as React from "react";
 
 import { series, seriesBySlug } from "@/lib/series";
-import { serviceBySlug } from "@/lib/services";
+import { servicesByLocale } from "@/lib/i18n/services";
+import { seriesCopyByLocale } from "@/lib/i18n/series";
 import { SeriesPage } from "@/components/site/series-page";
 import { PageTransition } from "@/components/site/page-transition";
 
@@ -24,12 +25,14 @@ export async function generateMetadata({
   const item = seriesBySlug[slug];
   if (!item) return {};
 
-  const platform = serviceBySlug[item.platform];
+  // The site opens in European Portuguese, so search results and the tab
+  // title describe the series in Portuguese too.
+  const platform = servicesByLocale.pt.find((s) => s.slug === item.platform);
   return {
     title: item.name,
     description:
-      item.summary ??
-      `${item.name}, a series in the CityScreen ${platform.name} platform. ${platform.tagline} Datasheet on request.`,
+      seriesCopyByLocale.pt[slug]?.summary ??
+      `${item.name}, uma série da plataforma ${platform?.name ?? "LED"} da CityScreen. Ficha técnica a pedido.`,
   };
 }
 

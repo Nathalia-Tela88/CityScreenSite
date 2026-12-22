@@ -80,7 +80,18 @@ export function PageHeader({
         )}
 
         {stats && stats.length > 0 && (
-          <dl className="mt-14 grid grid-cols-1 gap-px border border-seam bg-seam sm:grid-cols-3">
+          <dl
+            className={cn(
+              "mt-14 grid grid-cols-1 gap-px border border-seam bg-seam",
+              // One track per figure: a fixed three would leave the unused
+              // cells showing as grey blocks when a page has fewer figures.
+              stats.length >= 3
+                ? "sm:grid-cols-3"
+                : stats.length === 2
+                  ? "sm:grid-cols-2"
+                  : "sm:max-w-xs",
+            )}
+          >
             {stats.map((stat, index) => (
               <Reveal
                 key={stat.label}

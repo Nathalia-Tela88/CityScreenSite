@@ -33,7 +33,7 @@ export const BOOT_SCRIPT = `
     d.classList.add(t);
     var l = localStorage.getItem('${LOCALE_KEY}');
     if (l !== 'en' && l !== 'pt') l = 'pt';
-    d.setAttribute('lang', l);
+    d.setAttribute('lang', l === 'pt' ? 'pt-PT' : 'en');
   } catch (e) {}
 })();
 `;
@@ -77,12 +77,14 @@ export function useTheme() {
 
 export function useLocale() {
   const locale = useHtmlState<Locale>(
-    () => (document.documentElement.lang === "pt" ? "pt" : "en"),
+    () => (document.documentElement.lang.startsWith("pt") ? "pt" : "en"),
     "pt",
   );
 
   const setLocale = React.useCallback((next: Locale) => {
-    document.documentElement.setAttribute("lang", next);
+    // European Portuguese is declared as pt-PT so screen readers and
+    // translation tools do not fall back to a Brazilian voice or dictionary.
+    document.documentElement.setAttribute("lang", next === "pt" ? "pt-PT" : "en");
     try {
       localStorage.setItem(LOCALE_KEY, next);
     } catch {

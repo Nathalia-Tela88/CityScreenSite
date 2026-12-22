@@ -8,9 +8,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { FaqContent } from "./faq-content";
 
 export const metadata: Metadata = {
-  title: "FAQ",
+  title: "Perguntas frequentes",
   description:
-    "Permits, timelines, content software, warranty, financing and engineering: the questions CityScreen engineers answer on every Setúbal-area site survey.",
+    "Licenciamento, prazos, software de conteúdos, garantia, financiamento e engenharia: as perguntas a que os engenheiros da CityScreen respondem em cada levantamento na região de Setúbal.",
 };
 
 export default function Page() {

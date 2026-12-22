@@ -8,9 +8,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { GalleryContent } from "./gallery-content";
 
 export const metadata: Metadata = {
-  title: "Project gallery",
+  title: "Galeria de projetos",
   description:
-    "LED installations delivered across Portugal: media facades, control rooms, transparent shopfronts, festival stages and roadside billboard networks.",
+    "Instalações LED em Portugal: fachadas multimédia, salas de controlo, montras transparentes, palcos de festivais e redes de painéis publicitários à beira da estrada.",
 };
 
 export default function Page() {

@@ -26,6 +26,12 @@ export type Frame = {
   src: string;
   /** The ground this artwork was drawn against. */
   tone: "dark" | "light";
+  /**
+   * A full photograph rather than a diagram or cut-out: it fills the plate
+   * edge to edge instead of sitting on a padded ground, which would show as
+   * a white (or black) mat around a picture that has no margin of its own.
+   */
+  bleed?: boolean;
 };
 
 export type Series = {
@@ -89,9 +95,9 @@ export const series: Series[] = [
   { slug: "lmini", name: "LMini Series", platform: "professional",
     image: "/img/series/lmini/1.webp",
     frames: [
-      { src: "/img/series/lmini/1.webp", tone: "light" },
+      { src: "/img/series/lmini/1.webp", tone: "dark" },
       { src: "/img/series/lmini/2.webp", tone: "dark" },
-      { src: "/img/series/lmini/3.webp", tone: "light" },
+      { src: "/img/series/lmini/3.webp", tone: "dark", bleed: true },
     ],
   },
   { slug: "lmini-p", name: "LMini P Series", platform: "professional",
@@ -100,16 +106,21 @@ export const series: Series[] = [
       { src: "/img/series/lmini-p/1.webp", tone: "dark" },
       { src: "/img/series/lmini-p/2.webp", tone: "dark" },
       { src: "/img/series/lmini-p/3.webp", tone: "dark" },
-      { src: "/img/series/lmini-p/4.webp", tone: "light" },
+      { src: "/img/series/lmini-p/4.webp", tone: "dark" },
     ],
   },
   { slug: "lhp", name: "LHP Series", platform: "professional",
     image: "/img/series/lhp/1.webp",
     frames: [
-      { src: "/img/series/lhp/1.webp", tone: "light" },
+      { src: "/img/series/lhp/1.webp", tone: "dark" },
       { src: "/img/series/lhp/2.webp", tone: "light" },
       { src: "/img/series/lhp/3.webp", tone: "dark" },
       { src: "/img/series/lhp/4.webp", tone: "dark" },
+      { src: "/img/series/lhp/5.webp", tone: "dark" },
+      { src: "/img/series/lhp/6.webp", tone: "dark" },
+      { src: "/img/series/lhp/7.webp", tone: "dark" },
+      { src: "/img/series/lhp/8.webp", tone: "dark" },
+      { src: "/img/series/lhp/9.webp", tone: "dark" },
     ],
   },
 
@@ -117,10 +128,11 @@ export const series: Series[] = [
   { slug: "bnx-ii", name: "BNXⅡ Series", platform: "commercial",
     image: "/img/series/bnx-ii/1.webp",
     frames: [
-      { src: "/img/series/bnx-ii/1.webp", tone: "light" },
+      { src: "/img/series/bnx-ii/1.webp", tone: "dark" },
       { src: "/img/series/bnx-ii/2.webp", tone: "dark" },
       { src: "/img/series/bnx-ii/3.webp", tone: "dark" },
       { src: "/img/series/bnx-ii/4.webp", tone: "dark" },
+      { src: "/img/series/bnx-ii/5.webp", tone: "dark" },
     ],
   },
   // U-Natural is a Unilumin commercial product — a decorative texture screen
@@ -182,8 +194,8 @@ export const series: Series[] = [
     frames: [
       { src: "/img/series/lx-ii-pro/1.webp", tone: "dark" },
       { src: "/img/series/lx-ii-pro/2.webp", tone: "light" },
-      { src: "/img/series/lx-ii-pro/3.webp", tone: "light" },
-      { src: "/img/series/lx-ii-pro/4.webp", tone: "light" },
+      { src: "/img/series/lx-ii-pro/3.webp", tone: "dark" },
+      { src: "/img/series/lx-ii-pro/4.webp", tone: "dark" },
     ],
   },
   { slug: "ls-pro", name: "LS Pro Series", platform: "dooh",

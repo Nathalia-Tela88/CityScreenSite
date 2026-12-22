@@ -64,11 +64,6 @@ export const en = {
     titleBottom: "One contract.",
     lede: "We engineer, install and service LED display systems across Portugal, from structural drawings through final pixel calibration. No subcontractors. No panels that quit in February.",
     playVideo: "Play background video",
-    proof: [
-      { value: "12", unit: "yrs", label: "Operating in Portugal" },
-      { value: "400", unit: "+", label: "Installs commissioned" },
-      { value: "4", unit: "hr", label: "Average service response" },
-    ],
   },
 
   /* The eyebrow used to read "P0.9 mm to P10 mm". It was the first thing a
@@ -177,7 +172,7 @@ export const en = {
       {
         title: "Service",
         produces: "Response SLA",
-        body: "Spares held in Setúbal, a four-hour average response, and per-cabinet telemetry that flags a failing module before your audience notices it.",
+        body: "Spares held in Setúbal, and per-cabinet telemetry that flags a failing module before your audience notices it.",
       },
     ],
   },
@@ -286,6 +281,15 @@ export const en = {
     /* Shown where a frame has no caption written for it yet. A guess at what
        the manufacturer meant by a frame is worse than an admission. */
     frameUncaptioned: "Manufacturer frame. Caption to follow.",
+    /* The reading switch over the presentation. "In short" is what a client
+       meets first; "Technical" restores the full captions for an engineer. */
+    viewLabel: "Captions",
+    viewSimple: "In short",
+    viewTechnical: "Technical",
+    enlarge: "View full size",
+    closeViewer: "Close",
+    moreViews: "More views",
+    moreViewsHint: "Tap an image to see it full size, with its caption",
     specsOnRequest: "Published on request",
     specsFull: "The numbers, in full",
     specsBodyFull:
@@ -386,7 +390,7 @@ export const en = {
   },
 
   aboutPage: {
-    eyebrow: "Twelve years in Portugal",
+    eyebrow: "Based in Setúbal",
     title: "We fix the problem we saw in the field",
     lede: "We started CityScreen because we were tired of pulling cheap offshore panels off walls. A display is a capital asset, not a disposable screen, so we engineer every install for the site, handle the permit, fabricate the steel, and stay on call for the life of the product.",
     principlesEyebrow: "How we work",
@@ -408,16 +412,6 @@ export const en = {
         title: "A display is a capital asset",
         body: "We started CityScreen because we were tired of pulling cheap offshore panels off walls. Ten-year thinking changes what you specify, and what you refuse to.",
       },
-    ],
-    scaleEyebrow: "Scale",
-    scaleHeading: "Numbers that matter to a facility manager",
-    scaleBody:
-      "We measure our work in installs completed and service calls closed. Here is what that looks like across Portugal.",
-    numbers: [
-      { value: "12+", label: "Years serving Portugal" },
-      { value: "400+", label: "Installs completed" },
-      { value: "4 hr", label: "Average service response" },
-      { value: "99%", label: "Warranty fulfilment rate" },
     ],
     teamEyebrow: "Six people, one building",
     teamHeading: "The people who will actually be on your site",
@@ -442,7 +436,7 @@ export const en = {
       {
         name: "Priya Kapoor",
         role: "Service desk & parts",
-        body: "Runs the service desk and parts inventory. Average response time under four hours for critical failures.",
+        body: "Runs the service desk and parts inventory.",
       },
       {
         name: "James O'Reilly",
@@ -577,13 +571,11 @@ export const en = {
   },
 
   warrantyPage: {
-    eyebrow: "Four-hour average response",
+    eyebrow: "Service from Setúbal",
     title: "We do not disappear after the install",
     lede: "A CityScreen technician answers your call from our Setúbal office. We keep parts in stock here, and we stock modules for every system we have ever installed, including the ones we stopped selling years ago.",
     stats: [
       { label: "Parts & labour", value: "5 years" },
-      { label: "Average response", value: "4 hours" },
-      { label: "Warranty fulfilment", value: "99%" },
     ],
     callDesk: "Call the service desk",
     promisesEyebrow: "What you get",
@@ -628,7 +620,7 @@ export const en = {
       {
         n: "04",
         title: "On-site repair",
-        body: "Four-hour average response on business days, same-day on critical outdoor failures. Front-service platforms are repaired without dropping the wall.",
+        body: "Same-day on critical outdoor failures. Front-service platforms are repaired without dropping the wall.",
       },
       {
         n: "05",
@@ -669,11 +661,6 @@ export const en = {
         parameter: "Permits and engineering",
         cityscreen: "In-house certified engineer, included",
         offshore: "Your responsibility",
-      },
-      {
-        parameter: "Typical response",
-        cityscreen: "4 hours, business days",
-        offshore: "Next available shipment",
       },
     ],
     faqEyebrow: "Service questions",
@@ -789,11 +776,6 @@ export const pt: Dict = {
     titleBottom: "Um só contrato.",
     lede: "Projetamos, instalamos e assistimos sistemas de ecrãs LED em Portugal, do desenho estrutural à calibração final de píxel. Sem subcontratados. Sem painéis que desistem em fevereiro.",
     playVideo: "Reproduzir vídeo de fundo",
-    proof: [
-      { value: "12", unit: "anos", label: "A operar em Portugal" },
-      { value: "400", unit: "+", label: "Instalações concluídas" },
-      { value: "4", unit: "h", label: "Resposta média de assistência" },
-    ],
   },
 
   applications: {
@@ -892,7 +874,7 @@ export const pt: Dict = {
       {
         title: "Assistência",
         produces: "SLA de resposta",
-        body: "Peças em stock em Setúbal, resposta média de quatro horas e telemetria por cabinete que sinaliza um módulo em falha antes de o seu público reparar nela.",
+        body: "Peças em stock em Setúbal e telemetria por cabinete que sinaliza um módulo em falha antes de o seu público reparar nela.",
       },
     ],
   },
@@ -950,7 +932,7 @@ export const pt: Dict = {
     primer: [
       {
         term: "Pixel pitch",
-        body: "A distância entre um díodo e o seguinte, em milímetros. Quanto menor o pitch, mais perto pode estar antes de a imagem virar pontos.",
+        body: "A distância entre um díodo e o seguinte, em milímetros. Quanto menor o pitch, mais perto pode estar antes de a imagem se desfazer em pontos.",
       },
       {
         term: "Nits",
@@ -989,6 +971,13 @@ export const pt: Dict = {
     presentationLede:
       "A apresentação do próprio fabricante para esta série, pela ordem dele: primeiro o cabinete, depois o que decide uma especificação, depois a prova instalada. Todos os valores citados abaixo estão impressos na imagem que acompanham.",
     frameUncaptioned: "Imagem do fabricante. Legenda a seguir.",
+    viewLabel: "Legendas",
+    viewSimple: "Resumo",
+    viewTechnical: "Técnico",
+    enlarge: "Ver em tamanho real",
+    closeViewer: "Fechar",
+    moreViews: "Mais imagens",
+    moreViewsHint: "Toque numa imagem para a ver em tamanho real, com a legenda",
     specsOnRequest: "Disponíveis a pedido",
     specsFull: "Os números, na íntegra",
     specsBodyFull:
@@ -1088,7 +1077,7 @@ export const pt: Dict = {
   },
 
   aboutPage: {
-    eyebrow: "Doze anos em Portugal",
+    eyebrow: "Sediados em Setúbal",
     title: "Resolvemos o problema que vimos no terreno",
     lede: "Criámos a CityScreen porque estávamos fartos de retirar painéis baratos importados das paredes. Um ecrã é um ativo de capital, não um monitor descartável, por isso projetamos cada instalação para o local, tratamos do licenciamento, fabricamos a estrutura e ficamos disponíveis durante toda a vida útil do produto.",
     principlesEyebrow: "Como trabalhamos",
@@ -1110,16 +1099,6 @@ export const pt: Dict = {
         title: "Um ecrã é um ativo de capital",
         body: "Criámos a CityScreen porque estávamos fartos de retirar painéis baratos importados das paredes. Pensar a dez anos muda aquilo que se especifica. E aquilo que se recusa.",
       },
-    ],
-    scaleEyebrow: "Dimensão",
-    scaleHeading: "Números que interessam a um gestor de instalações",
-    scaleBody:
-      "Medimos o nosso trabalho em instalações concluídas e chamadas de assistência encerradas. É isto que isso representa em Portugal.",
-    numbers: [
-      { value: "12+", label: "Anos ao serviço de Portugal" },
-      { value: "400+", label: "Instalações concluídas" },
-      { value: "4 h", label: "Resposta média de assistência" },
-      { value: "99%", label: "Taxa de cumprimento da garantia" },
     ],
     teamEyebrow: "Seis pessoas, um edifício",
     teamHeading: "As pessoas que vão estar mesmo no seu local",
@@ -1144,7 +1123,7 @@ export const pt: Dict = {
       {
         name: "Priya Kapoor",
         role: "Assistência e peças",
-        body: "Gere o serviço de assistência e o stock de peças. Tempo médio de resposta inferior a quatro horas em falhas críticas.",
+        body: "Gere o serviço de assistência e o stock de peças.",
       },
       {
         name: "James O'Reilly",
@@ -1179,7 +1158,7 @@ export const pt: Dict = {
     reachEyebrow: "Fale connosco diretamente",
     officeLabel: "Escritório",
     hours:
-      "Segunda a sexta, 07:00 – 17:00 ET. A linha de assistência funciona 24 horas por dia para eventos ativos e instalações monitorizadas.",
+      "Segunda a sexta, das 7h00 às 17h00. A linha de assistência funciona 24 horas por dia para eventos ativos e instalações monitorizadas.",
     whereEyebrow: "Para onde enviar o quê",
     routes: [
       {
@@ -1279,13 +1258,11 @@ export const pt: Dict = {
   },
 
   warrantyPage: {
-    eyebrow: "Resposta média de quatro horas",
+    eyebrow: "Assistência a partir de Setúbal",
     title: "Não desaparecemos depois da instalação",
     lede: "Um técnico da CityScreen atende a sua chamada a partir do nosso escritório em Setúbal. Mantemos peças em stock aqui e temos módulos para todos os sistemas que alguma vez instalámos, incluindo os que deixámos de vender há anos.",
     stats: [
       { label: "Peças e mão de obra", value: "5 anos" },
-      { label: "Resposta média", value: "4 horas" },
-      { label: "Cumprimento da garantia", value: "99%" },
     ],
     callDesk: "Ligar para a assistência",
     promisesEyebrow: "O que recebe",
@@ -1305,7 +1282,7 @@ export const pt: Dict = {
       },
       {
         title: "Telemetria por cabinete",
-        body: "Os sistemas monitorizados reportam-nos temperatura, estado das ventoinhas e falhas de pixel. Na maioria dos contratos, ligamos-lhe a avisar de um módulo em falha antes de o notar.",
+        body: "Os sistemas monitorizados reportam-nos temperatura, estado das ventoinhas e falhas de píxel. Na maioria dos contratos, ligamos-lhe a avisar de um módulo em falha antes de o notar.",
       },
     ],
     stepsEyebrow: "Cinco passos",
@@ -1331,7 +1308,7 @@ export const pt: Dict = {
       {
         n: "04",
         title: "Reparação no local",
-        body: "Resposta média de quatro horas em dias úteis, no próprio dia em falhas críticas no exterior. As plataformas com acesso frontal são reparadas sem desmontar o ecrã.",
+        body: "No próprio dia em falhas críticas no exterior. As plataformas com acesso frontal são reparadas sem desmontar o ecrã.",
       },
       {
         n: "05",
@@ -1372,11 +1349,6 @@ export const pt: Dict = {
         parameter: "Licenciamento e engenharia",
         cityscreen: "Engenheiro interno, incluído",
         offshore: "Da sua responsabilidade",
-      },
-      {
-        parameter: "Resposta típica",
-        cityscreen: "4 horas, dias úteis",
-        offshore: "Próxima expedição disponível",
       },
     ],
     faqEyebrow: "Perguntas sobre assistência",

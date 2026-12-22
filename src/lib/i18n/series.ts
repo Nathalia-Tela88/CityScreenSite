@@ -683,7 +683,7 @@ const pt: Record<string, SeriesCopy> = {
           { parameter: "Pixel pitch", value: "1,25 / 1,56 mm" },
           { parameter: "Luminosidade", value: "600 nits" },
           {
-            parameter: "Densidade de pixels",
+            parameter: "Densidade de píxeis",
             value: "640 000 / 409 600 px/m²",
           },
           {
@@ -713,7 +713,7 @@ const pt: Record<string, SeriesCopy> = {
     heroStats: [
       { label: "Pixel pitch", value: "0,9 – 2,5 mm" },
       { label: "Grau de proteção", value: "IP30" },
-      { label: "Densidade de pixels", value: "até 1,14 M/m²" },
+      { label: "Densidade de píxeis", value: "até 1,14 M/m²" },
     ],
     highlights: [
       {
@@ -741,7 +741,7 @@ const pt: Record<string, SeriesCopy> = {
             note: "800 nits a 2,5 mm",
           },
           {
-            parameter: "Densidade de pixels",
+            parameter: "Densidade de píxeis",
             value: "160 000 – 1 137 777 px/m²",
           },
           { parameter: "Grau de proteção", value: "IP30" },
@@ -851,7 +851,7 @@ const pt: Record<string, SeriesCopy> = {
 
   /* --- Aluguer ---------------------------------------------------------- */
   lrs: {
-    tagline: "A sua solução descomplicada para aluguer",
+    tagline: "Aluguer sem complicações",
     summary:
       "A série de aluguer de uso geral, interior e exterior a partir de uma só plataforma. Cabinetes leves e totalmente modulares que curvam em côncavo ou convexo e fazem um canto redondo de 90°, com a caixa de controlo, a estrutura e o módulo divididos em três secções assistíveis. Construída em torno do relógio da montagem, não da ficha técnica.",
     heroStats: [
@@ -938,7 +938,7 @@ const pt: Record<string, SeriesCopy> = {
           { parameter: "Rácio de contraste", value: "15 000:1" },
           { parameter: "Gama de cor", value: "96% DCI-P3" },
           {
-            parameter: "Densidade de pixels",
+            parameter: "Densidade de píxeis",
             value: "até 409 600 px/m²",
             note: "a 1,5 mm",
           },
@@ -1018,7 +1018,7 @@ const pt: Record<string, SeriesCopy> = {
     highlights: [
       {
         title: "Visto de perto, em plena luz do dia",
-        body: "Até 7 500 nits abaixo dos 4 mm. Uma face ao nível da rua compete com sol direto sendo lida a poucos metros, e é essa combinação que exclui a maioria dos produtos de exterior.",
+        body: "Até 7 500 nits abaixo dos 4 mm. Uma face ao nível da rua compete com sol direto quando é lida a poucos metros, e é essa combinação que exclui a maioria dos produtos de exterior.",
       },
       {
         title: "IP66, cablagem incluída",
@@ -1047,7 +1047,7 @@ const pt: Record<string, SeriesCopy> = {
   },
 
   "ls-pro": {
-    tagline: "Vá em grande, aguente, feito para durar",
+    tagline: "Grande formato, construído para durar",
     summary:
       "A série de outdoors de grande formato: 6,67 a 10 mm até 10 000 nits, selada a IP66/65 e projetada para ser içada por grua como cabinete único ou como ecrã completo. Especificada para faces de autoestrada e envolvimentos de edifícios, onde o método de instalação conta tanto como a imagem.",
     heroStats: [

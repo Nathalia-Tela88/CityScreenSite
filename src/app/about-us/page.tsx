@@ -8,9 +8,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { AboutContent } from "./about-content";
 
 export const metadata: Metadata = {
-  title: "About us",
+  title: "Sobre nós",
   description:
-    "CityScreen keeps structural engineering, fabrication, installation and commissioning in-house. Twelve years and 400 installs across Portugal.",
+    "A CityScreen mantém em casa a engenharia estrutural, o fabrico, a instalação e o comissionamento, em todo o país.",
 };
 
 export default function Page() {

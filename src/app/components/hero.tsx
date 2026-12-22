@@ -4,8 +4,6 @@ import * as React from "react";
 
 import { useT } from "@/lib/i18n";
 import { VideoBackdrop } from "@/components/site/video-backdrop";
-import { CountUp } from "@/components/site/count-up";
-import { Reveal } from "@/components/site/reveal";
 import { ParallaxLayer, ParallaxScene } from "@/components/site/parallax";
 import { Cta, Display, Eyebrow, Lede } from "@/components/site/primitives";
 
@@ -101,28 +99,6 @@ export function Hero() {
           </div>
         </ParallaxLayer>
       </ParallaxScene>
-
-      {/* Status strip along the bottom edge of the wall. */}
-      <div className="border-t border-seam bg-obsidian">
-        <dl className="grid grid-cols-1 divide-y divide-seam sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-          {t.hero.proof.map((item, index) => (
-            <Reveal
-              key={item.label}
-              delay={index * 0.12}
-              className="px-6 py-6 md:px-10 md:py-7"
-            >
-              <dd className="flex items-baseline gap-1">
-                <CountUp
-                  value={item.value}
-                  className="tabular font-display text-3xl font-medium text-filament md:text-4xl"
-                />
-                <span className="label-data text-signal">{item.unit}</span>
-              </dd>
-              <dt className="label-data mt-3 text-graphite-dim">{item.label}</dt>
-            </Reveal>
-          ))}
-        </dl>
-      </div>
     </section>
   );
 }

@@ -24,7 +24,7 @@ import { useLocale, useTheme, type Locale } from "@/components/site/preferences"
 const useIsomorphicLayoutEffect =
   typeof window === "undefined" ? React.useEffect : React.useLayoutEffect;
 
-function Segmented({
+export function Segmented({
   label,
   options,
   value,
@@ -165,8 +165,8 @@ export function LocaleSwitch({ className }: { className?: string }) {
       value={locale}
       onChange={(next) => setLocale(next as Locale)}
       options={[
-        { value: "en", label: "EN", title: "English" },
         { value: "pt", label: "PT", title: "Português" },
+        { value: "en", label: "EN", title: "English" },
       ]}
     />
   );

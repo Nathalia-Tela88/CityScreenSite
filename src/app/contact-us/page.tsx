@@ -8,9 +8,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { ContactContent } from "./contact-content";
 
 export const metadata: Metadata = {
-  title: "Contact us",
+  title: "Contactos",
   description:
-    "Send CityScreen the site address and the application. You get a stamped proposal with a fixed price and a delivery date inside five business days.",
+    "Envie à CityScreen a morada do local e a aplicação. Recebe uma proposta carimbada, com preço fixo e data de entrega, em cinco dias úteis.",
 };
 
 export default function Page() {

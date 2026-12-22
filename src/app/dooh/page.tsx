@@ -4,9 +4,9 @@ import { ServicePage } from "@/components/site/service-page";
 import { PageTransition } from "@/components/site/page-transition";
 
 export const metadata: Metadata = {
-  title: "DOOH Billboards",
+  title: "Outdoors DOOH",
   description:
-    "Outdoor media surfaces at 10,000 nits, sealed to IP65 and rated from −30 °C to +60 °C. Specified as revenue assets with programmatic play-out logs.",
+    "Superfícies de publicidade exterior a 10 000 nits, seladas a IP65 e classificadas de −30 °C a +60 °C. Especificadas como ativos de receita, com registos de emissão programática.",
 };
 
 export default function Page() {

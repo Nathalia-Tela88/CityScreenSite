@@ -126,7 +126,7 @@ const pt: Project[] = [
     disciplineKey: "dooh",
     year: "2025",
     summary:
-      "Reabilitação de fachada envolvendo o embasamento de uma torre no centro. Cada módulo foi suspenso de uma nova estrutura secundária em aço, projetada com o engenheiro estrutural do edifício, e depois comissionado como ativo de media rentável.",
+      "Reabilitação de fachada que envolve o embasamento de uma torre no centro. Cada módulo foi suspenso de uma nova estrutura secundária em aço, projetada com o engenheiro estrutural do edifício, e depois comissionado como ativo de media rentável.",
     specs: [
       { label: "Pitch", value: "P6,6" },
       { label: "Área", value: "612 m²" },
@@ -211,7 +211,7 @@ const pt: Project[] = [
     disciplineKey: "dooh",
     year: "2024",
     summary:
-      "Superfície contínua que dobra uma esquina de 90° sem junta visível, mapeada como uma só tela para que a criatividade corra sem quebra ao virar.",
+      "Superfície contínua que dobra uma esquina de 90° sem junta visível, mapeada como uma só imagem para que a criatividade corra sem quebra ao virar.",
     specs: [
       { label: "Pitch", value: "P4" },
       { label: "Esquina", value: "90° sem junta" },
