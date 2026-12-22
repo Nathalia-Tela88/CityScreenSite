@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
+/* `npm run export` sets STATIC_EXPORT=1 to build the site as plain files for
+   ordinary web hosting, where there is no Node server (see
+   scripts/export-static.mjs). Every other command — dev, build, start — is
+   untouched by it. */
+const staticExport = process.env.STATIC_EXPORT === "1";
+
 const nextConfig: NextConfig = {
+  // Plain files: every route becomes a folder with an index.html, which any
+  // host serves at /route/ without rewrite rules.
+  ...(staticExport ? { output: "export" as const, trailingSlash: true } : {}),
   // Next.js blocks cross-origin requests to dev-only assets by default — the
   // dev server only trusts `localhost` out of the box. Opening the site from
   // a phone on the LAN (http://<this-PC's-IP>:3001) counts as cross-origin,
@@ -20,6 +29,9 @@ const nextConfig: NextConfig = {
     // directly behind crisp headline type, where they are obvious.
     qualities: [75, 90],
     formats: ["image/avif", "image/webp"],
+    // A static host has no image optimizer behind it: images are served as
+    // the files themselves, which the export script shrinks beforehand.
+    ...(staticExport ? { unoptimized: true } : {}),
   },
 };
 
